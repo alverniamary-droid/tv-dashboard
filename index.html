@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=1920, height=1080">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TV Dashboard</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Everything is drawn at 1920x1080 inside #stage, then app.js shrinks or grows it to fit the screen -->
+  <div id="stage">
   <h1 class="greeting" id="greeting">Good Afternoon, Chief</h1>
 
   <main class="panels">
@@ -20,6 +22,7 @@
       <ol class="movie-list" id="movies-list"></ol>
     </section>
   </main>
+  </div>
 
   <script src="app.js"></script>
 </body>

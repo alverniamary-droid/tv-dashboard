@@ -182,6 +182,21 @@ function updateGreeting() {
   document.getElementById("greeting").textContent = part + ", " + GREETING_NAME;
 }
 
+// Shrink or grow the 1920x1080 dashboard so it fills the screen without scrolling
+function fitToScreen() {
+  var stage = document.getElementById("stage");
+  var w = window.innerWidth;
+  var h = window.innerHeight;
+  var scale = Math.min(w / 1920, h / 1080);
+  var left = (w - 1920 * scale) / 2;
+  var top = (h - 1080 * scale) / 2;
+  var t = "translate(" + left + "px, " + top + "px) scale(" + scale + ")";
+  stage.style.webkitTransform = t;
+  stage.style.transform = t;
+}
+
+fitToScreen();
+window.addEventListener("resize", fitToScreen);
 build();
 select(0);
 updateGreeting();

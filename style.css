@@ -13,9 +13,10 @@
 }
 
 html, body {
-  width: 1920px;
-  height: 1080px;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
+  background: #000;
   color: #ffffff;
   font-family: "Oswald", "Arial Narrow", Arial, sans-serif;
 }
@@ -25,7 +26,14 @@ html, body {
  * with the text and boxes taken out ("background.jpg"). It already has the
  * two see-through panels painted in, so the panels below have no colour.
  */
-body {
+/* The whole dashboard is drawn at 1920x1080 and scaled to fit by app.js */
+#stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  transform-origin: 0 0;
   background-color: #3a2c22;
   background-image: url("background.jpg"), radial-gradient(ellipse at center, #6b5440 0%, #2a1f18 100%);
   background-size: cover;
