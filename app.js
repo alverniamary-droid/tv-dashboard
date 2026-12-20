@@ -16,11 +16,11 @@ var DASHBOARD_ROWS = [
     title: "Top News on YouTube",
     type: "news",
     items: [
-      { title: "AHY Sebut Merry Riana Cocok Jadi Juru Kampanye Nasional Demokrat", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/RtKCHr8tR1A/hqdefault.jpg", url: "https://www.youtube.com/watch?v=RtKCHr8tR1A" },
-      { title: "Konferensi Pers DPR Terkait RUU Pemilu", channel: "Metro TV", thumbnail: "https://i.ytimg.com/vi/nEYz9_vEAoA/hqdefault.jpg", url: "https://www.youtube.com/watch?v=nEYz9_vEAoA" },
+      { title: "AHY: Demokrat Tak Ajukan Nama Wapres Pengganti Gibran, Serahkan ke Prabowo", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/lCztwFHb0QM/hqdefault.jpg", url: "https://www.youtube.com/watch?v=lCztwFHb0QM" },
+      { title: "Komisi II DPR RI: Rapat dengan Kelompok Perempuan soal RUU Pemilu", channel: "TV Parlemen", thumbnail: "https://i.ytimg.com/vi/sov_Xf7jbhY/hqdefault.jpg", url: "https://www.youtube.com/watch?v=sov_Xf7jbhY" },
       { title: "Banjir Rob Melanda Marunda Jakarta Utara, Warga Khawatir Jembatan Miring", channel: "Metro TV", thumbnail: "https://i.ytimg.com/vi/B9_Y0ScFz8Y/hqdefault.jpg", url: "https://www.youtube.com/watch?v=B9_Y0ScFz8Y" },
-      { title: "Pramono Sebut Pembangunan Giant Sea Wall Jakarta Mulai Maret 2027", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/VwRVhcAAhcU/hqdefault.jpg", url: "https://www.youtube.com/watch?v=VwRVhcAAhcU" },
-      { title: "Kapal Kayu Bocor Dihantam Ombak di Pulau Seribu, 10 Orang Dievakuasi", channel: "Metro TV", thumbnail: "https://i.ytimg.com/vi/Sj_loWkKON8/hqdefault.jpg", url: "https://www.youtube.com/watch?v=Sj_loWkKON8" }
+      { title: "Banjir Jakarta 2026: BPBD dan Peneliti BRIN Ungkap Pola Bencana", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/hO09hc-Ypos/hqdefault.jpg", url: "https://www.youtube.com/watch?v=hO09hc-Ypos" },
+      { title: "Pramono Sebut Pembangunan Giant Sea Wall Jakarta Mulai Maret 2027", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/VwRVhcAAhcU/hqdefault.jpg", url: "https://www.youtube.com/watch?v=VwRVhcAAhcU" }
     ]
   },
   {
