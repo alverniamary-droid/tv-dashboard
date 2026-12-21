@@ -16,7 +16,7 @@ var DASHBOARD_ROWS = [
     title: "Top News on YouTube",
     type: "news",
     items: [
-      { title: "AHY: Demokrat Tak Ajukan Nama Wapres Pengganti Gibran, Serahkan ke Prabowo", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/lCztwFHb0QM/hqdefault.jpg", url: "https://www.youtube.com/watch?v=lCztwFHb0QM" },
+      { title: "Amran Terpilih Jadi Wapres: Bagaimana MPR Memilihnya?", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/PfuqgU8diT0/hqdefault.jpg", url: "https://www.youtube.com/watch?v=PfuqgU8diT0" },
       { title: "Komisi II DPR RI: Rapat dengan Kelompok Perempuan soal RUU Pemilu", channel: "TV Parlemen", thumbnail: "https://i.ytimg.com/vi/sov_Xf7jbhY/hqdefault.jpg", url: "https://www.youtube.com/watch?v=sov_Xf7jbhY" },
       { title: "Banjir Rob Melanda Marunda Jakarta Utara, Warga Khawatir Jembatan Miring", channel: "Metro TV", thumbnail: "https://i.ytimg.com/vi/B9_Y0ScFz8Y/hqdefault.jpg", url: "https://www.youtube.com/watch?v=B9_Y0ScFz8Y" },
       { title: "Banjir Jakarta 2026: BPBD dan Peneliti BRIN Ungkap Pola Bencana", channel: "YouTube", thumbnail: "https://i.ytimg.com/vi/hO09hc-Ypos/hqdefault.jpg", url: "https://www.youtube.com/watch?v=hO09hc-Ypos" },
